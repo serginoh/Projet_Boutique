@@ -19,7 +19,7 @@ for (let j of jeuDedans) {
 const listeJeux = document.getElementById("liste-jeux");
 const compteur = document.querySelector("#compteur");
 const formulaire = document.querySelector("#formAjout");
-const buttonFiltre = document.getElementById("#btnChers");
+const buttonFiltre = document.getElementById("btnChers");
 
 const recherche = document.querySelector("#rechercher");
 
@@ -84,10 +84,11 @@ formulaire.addEventListener("submit", function(e) {
 
 //filtrage
 
-// buttonFiltre.addEventListener("click", function() {
-//     let chers = maBoutique.jeux.filter(j => j.prix > 60);
-//     affichage(chers);
-// });
+buttonFiltre.addEventListener("click", function() {
+    let chers = maBoutique.jeux.filter(j => j.prix > 60);
+    affichage(chers);
+});
+
 
 // suppression
 listeJeux.addEventListener("click", function(e) {
