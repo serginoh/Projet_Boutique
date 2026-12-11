@@ -1,6 +1,6 @@
-import {Jeu} from "./classes/Jeu.js";
-import {Boutique} from "./classes/Boutique.js";
-
+import { Jeu } from "./classes/Jeu.js";
+import { Boutique } from "./classes/Boutique.js";
+import { verifierPrix } from "./fonctions.js/fonctions.js";
 import jeuDedans from "./data/jeux.js";
 
 
@@ -16,10 +16,11 @@ for (let j of jeuDedans) {
 
 // Je vais chercher mes éléments avec les document et query
 
+const listeJeux = document.getElementById("liste-jeux");
 const compteur = document.querySelector("#compteur");
 const formulaire = document.querySelector("#formAjout");
 const buttonFiltre = document.getElementById("#btnChers");
-const listeJeux =  document.getElementById("#liste-jeux");
+
 
 
 
