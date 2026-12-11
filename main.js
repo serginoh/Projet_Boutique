@@ -65,6 +65,7 @@ formulaire.addEventListener("submit", function(e) {
     affichage();
 });
 
+// ajout
 formulaire.addEventListener("submit", function(e) {
     e.preventDefault();
 
@@ -80,6 +81,15 @@ formulaire.addEventListener("submit", function(e) {
 
 })
 
+
+// suppression
+listeJeux.addEventListener("click", function(e) {
+    if (e.target.classList.contains("suppr")) {
+        let idsupp = e.target.dataset.index;
+        maBoutique.supprimerJeu(idsupp);
+        affichage();
+    }
+})
 
 
 
