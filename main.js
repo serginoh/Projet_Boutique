@@ -32,7 +32,7 @@ function affichage(liste = maBoutique.afficherJeux()) {
         carte.className = "carte";
 
         if (Jeu.prix > 60) {
-            carte.classList.add(" trop cher");
+            carte.classList.add("cher");
         }
 
         carte.innerHTML = `
