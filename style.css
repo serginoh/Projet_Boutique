@@ -1,0 +1,34 @@
+* {
+    background: black;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+
+h1 {color: lightblue;
+margin-bottom: 35px;
+}
+
+
+.form-box {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 0 auto 10px auto; 
+}
+
+input, select, button {
+    width : 50%;
+    padding: 20px;
+    border-radius: 10px;
+    margin : 10px 0
+}
+
+.carte {
+    width:  210px;
+    padding: 20px;
+    background: grey;
+    text-align: left;
+    border: 2px solid #333
+}
