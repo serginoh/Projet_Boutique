@@ -82,6 +82,17 @@ formulaire.addEventListener("submit", function(e) {
 })
 
 
+//filtrage
+
+buttonFiltre.addEventListener("click", function() {
+    let cartes = document.querySelectorAll(".carte");
+    cartes.forEach(carte => {
+        if (prix > 60) {
+            carte.classList.add("chers");
+        }
+    });
+});
+
 // suppression
 listeJeux.addEventListener("click", function(e) {
     if (e.target.classList.contains("suppr")) {
