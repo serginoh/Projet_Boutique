@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Boutique Gaming</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <h1>Ma Boutique Gaming</h1>
+
+    <div class="form-box">
+        <form id="formAjout">
+            <input type="text" id="nomJeu" placeholder="Nom du jeu" required>
+            <input type="number" id="prixJeu" placeholder="Prix" required>
+            <select id="categJeu">
+                <option value="Action">Action</option>
+                <option value="RPG">RPG</option>
+                <option value="Sport">Sport</option>
+                <option value="Survie">Survie</option>
+            </select>
+            <button type="submit">Ajouter un jeu</button>
+        </form>
+    </div>
+
+    <div id="compteur">Nombre de jeux : 0</div>
+
+    <button id="btnChers">Afficher les jeux chers (>60€)</button>
+
+    <div id="liste-jeux"></div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
