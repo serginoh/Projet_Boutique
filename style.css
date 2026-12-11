@@ -22,6 +22,7 @@ input, select, button {
     width : 50%;
     padding: 20px;
     border-radius: 10px;
+    border: none;
     margin : 10px 0;
     font-size: 16px;
 }
@@ -36,7 +37,7 @@ button:hover {
 .carte {
     width:  210px;
     padding: 20px;
-    background: grey;
+    background: #1a1a1a;
     text-align: left;
     border: 2px solid #333
 }
@@ -64,6 +65,5 @@ button:hover {
     gap : 30px;
     justify-content: center;
     margin-top: 10px;
-
 
 }

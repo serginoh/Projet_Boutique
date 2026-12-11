@@ -21,7 +21,7 @@ const compteur = document.querySelector("#compteur");
 const formulaire = document.querySelector("#formAjout");
 const buttonFiltre = document.getElementById("#btnChers");
 
-
+const recherche = document.querySelector("#rechercher");
 
 
 function affichage(liste = maBoutique.afficherJeux()) {
@@ -85,12 +85,8 @@ formulaire.addEventListener("submit", function(e) {
 //filtrage
 
 // buttonFiltre.addEventListener("click", function() {
-//     let cartes = document.querySelectorAll(".carte");
-//     cartes.forEach(carte => {
-//         if (prix > 60) {
-//             carte.classList.add("chers");
-//         }
-//     });
+//     let chers = maBoutique.jeux.filter(j => j.prix > 60);
+//     affichage(chers);
 // });
 
 // suppression
@@ -103,6 +99,14 @@ listeJeux.addEventListener("click", function(e) {
 })
 
 
+
+// BONUS
+
+recherche.addEventListener("input", function() {
+    let texte = recherche.value.toLowerCase();
+    let resultats = maBoutique.jeux.filter(f => f.nom.toLowerCase().includes(texte));
+    affichage(resultats);
+});
 
 
 
