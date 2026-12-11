@@ -57,3 +57,13 @@ button:hover {
     font-weight: bold;
     margin: 15px;
 }
+
+#liste-jeux {
+    display : flex ;
+    flex-wrap: wrap;
+    gap : 30px;
+    justify-content: center;
+    margin-top: 10px;
+
+
+}
