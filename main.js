@@ -1,6 +1,6 @@
 import {Jeu} from "./classes/Jeu.js";
 import {Boutique} from "./classes/Boutique.js";
-import {jeux} from "./data/jeux.js";
+
 import jeuDedans from "./data/jeux.js";
 
 
@@ -47,3 +47,31 @@ function affichage(liste = maBoutique.afficherJeux()) {
 
     compteur.textContent = `Nombre de jeux : ${maBoutique.nombreJeux()}`;
 }
+
+formulaire.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let nom = document.querySelector("#nomJeu").value;
+    let prix = Number(document.querySelector("prixJeu").value);
+    let categ = document.querySelector("#categJeu").value;
+
+
+
+    let jeu = new Jeu(nom,prix, categ);
+    maBoutique.ajouterJeu(jeu);
+
+    formulaire.reset();
+    affichage();
+});
+
+
+
+
+
+
+
+
+// lancement programme 
+affichage();
+
+console.log("Boutique ok");

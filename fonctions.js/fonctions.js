@@ -5,7 +5,7 @@ export function calculReduction (prix) {
     return prix
 }
 
-export function verifierPrix(prix) {
+export function verifierPrix (prix) {
     if (prix > 70) {
         return"Jeu cher";
     } else { 
