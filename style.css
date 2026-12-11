@@ -22,7 +22,8 @@ input, select, button {
     width : 50%;
     padding: 20px;
     border-radius: 10px;
-    margin : 10px 0
+    margin : 10px 0;
+    font-size: 16px;
 }
 
 button {background: blue;
@@ -41,3 +42,18 @@ button:hover {
 }
 
 
+.carte.cher {
+    border-color: red;
+    font-weight: bold;
+}
+
+.carte button {
+    background: red;
+    margin-top: 10px;
+}
+ 
+#compteur {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px;
+}
