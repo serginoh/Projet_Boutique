@@ -23,3 +23,27 @@ let listeJeux =  document.getElementById("#liste-jeux");
 
 
 
+function affichage(liste = maBoutique.afficherJeux()) {
+    listeJeux.innerHTML = "";
+
+    liste.forEach((jeu, index) => {
+        let carte = document.createElement("div");
+        carte.className = "carte";
+
+        if (jeu.prix > 60) {
+            carte.classList.add(" trop cher");
+        }
+
+        carte.innerHTML = `
+            <h3>${jeu.nom}</h3>
+            <p>Prix : ${jeu.prix}€ </p>
+            <p>Catégorie : ${jeu.categorie}</p>
+            <p>${verifierPrix(jeu.prix)}</p>
+            <button class="suppr" data-index="${index}">Supprimer</button>
+        `;
+
+       listeJeux.appendChild(carte);
+    });
+
+    compteur.textContent = `Nombre de jeux : ${maBoutique.nombreJeux()}`;
+}
