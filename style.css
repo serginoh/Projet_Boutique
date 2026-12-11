@@ -25,6 +25,13 @@ input, select, button {
     margin : 10px 0
 }
 
+button {background: blue;
+color: white;
+}
+
+button:hover {
+    background: #0056b3;
+}
 .carte {
     width:  210px;
     padding: 20px;
